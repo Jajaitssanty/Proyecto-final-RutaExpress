@@ -1,0 +1,23 @@
+# Compiled output
+/bin/
+/target/
+*.class
+
+# Local credentials and OAuth tokens
+correo.properties
+credentials.json
+client_secret*.json
+tokens/
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE and operating system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+hs_err_pid*.log
+*.tmp
+*.swp

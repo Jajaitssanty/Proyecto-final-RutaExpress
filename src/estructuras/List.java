@@ -1,6 +1,7 @@
 package estructuras;
 
 import modelos.Cliente;
+import modelos.Paquete;
 import grafo.Vertex;
 
 public class List {
@@ -84,12 +85,36 @@ public class List {
         Node cliente = null;
         Node aux=head;
         while(aux!=null) {
-            if (((Cliente)aux.getData()).getDocumento() == data) {
+            if (String.valueOf(((Cliente)aux.getData()).getDocumento()).equals(String.valueOf(data))) {
                 cliente = aux;
             }
             aux = aux.getLink();
         }
         return cliente;
+    }
+
+    public Node buscarClientePorDocumento(String documento) {
+        Node aux = head;
+        while (aux != null) {
+            Cliente cliente = (Cliente) aux.getData();
+            if (cliente.getDocumento().equalsIgnoreCase(documento.trim())) {
+                return aux;
+            }
+            aux = aux.getLink();
+        }
+        return null;
+    }
+
+    public Node buscarPaquetePorGuia(String numeroDeGuia) {
+        Node aux = head;
+        while (aux != null) {
+            Paquete paquete = (Paquete) aux.getData();
+            if (paquete.getNumeroDeGuia().equals(numeroDeGuia.trim())) {
+                return aux;
+            }
+            aux = aux.getLink();
+        }
+        return null;
     }
 
     @Override

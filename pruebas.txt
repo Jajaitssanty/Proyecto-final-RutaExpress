@@ -1,0 +1,19 @@
+Casos de prueba manuales
+
+1. Registrar cliente nuevo con documento único.
+2. Buscar cliente por las primeras letras de su nombre.
+3. Admitir paquete con sedes y vía habilitada.
+4. Rechazar paquete si no existe el remitente.
+5. Rechazar paquete si no hay ruta habilitada.
+6. Mostrar bodega y ocupación.
+7. Registrar vehículo sin placa repetida.
+8. Cargar vehículo disponible sin exceder peso o volumen.
+9. Verificar que una moto rechace paquetes frágiles o mayores de 10 kg.
+10. Despachar vehículo y verificar estado En ruta.
+11. Registrar entrega exitosa y devolver paquete no entregado.
+12. Cambiar una vía a cerrada y verificar sedes aisladas.
+13. Consultar ruta más corta con vías habilitadas.
+14. Radicar PQR y verificar el número generado.
+15. Dejar PQR en trámite y comprobar que vuelve al final.
+16. Cerrar PQR y verificar correo e historial.
+17. Generar R21 y comprobar informe_AAAA-MM-DD.txt.

@@ -11,6 +11,14 @@ public class DoubleList {
     {
         return head==null && last==null;
     }
+
+    public DoubleNode getHead() {
+        return head;
+    }
+
+    public DoubleNode getLast() {
+        return last;
+    }
     
     public void AddFirst(Object data)
     {

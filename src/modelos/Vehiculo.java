@@ -3,40 +3,102 @@ package modelos;
 import estructuras.Stack;
 
 public class Vehiculo {
-    private String nombre;
-    private int edad;
-    private int documento;
+    private String placa;
+    private String tipoVehiculo;
+    private double capacidadKilogramos;
+    private double capacidadMetrosCubicos;
+    private double rendimientoKilometrosPorGalon;
+    private String codigoSedeBase;
+    private String estado;
+    private double kilometrosRecorridos;
+    private String cedulaConductor;
+    private String nombreConductor;
+    private String celularConductor;
+    private String correoConductor;
+    private String categoriaLicencia;
     private Stack pilaDePaquetes;
 
-    public Vehiculo(String nombre, int edad, int documento) {
-        this.nombre = nombre;
-        this.edad = edad;
-        this.documento = documento;
+    public Vehiculo(String placa, String tipoVehiculo,
+            double capacidadKilogramos, double capacidadMetrosCubicos,
+            double rendimientoKilometrosPorGalon, String codigoSedeBase,
+            String estado, double kilometrosRecorridos,
+            String cedulaConductor, String nombreConductor,
+            String celularConductor, String correoConductor,
+            String categoriaLicencia) {
+        this.placa = placa;
+        this.tipoVehiculo = tipoVehiculo;
+        this.capacidadKilogramos = capacidadKilogramos;
+        this.capacidadMetrosCubicos = capacidadMetrosCubicos;
+        this.rendimientoKilometrosPorGalon = rendimientoKilometrosPorGalon;
+        this.codigoSedeBase = codigoSedeBase;
+        this.estado = estado;
+        this.kilometrosRecorridos = kilometrosRecorridos;
+        this.cedulaConductor = cedulaConductor;
+        this.nombreConductor = nombreConductor;
+        this.celularConductor = celularConductor;
+        this.correoConductor = correoConductor;
+        this.categoriaLicencia = categoriaLicencia;
         pilaDePaquetes = new Stack();
     }
 
-    public String getNombre() {
-        return nombre;
+    public String getPlaca() {
+        return placa;
     }
 
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
+    public String getTipoVehiculo() {
+        return tipoVehiculo;
     }
 
-    public int getEdad() {
-        return edad;
+    public double getCapacidadKilogramos() {
+        return capacidadKilogramos;
     }
 
-    public void setEdad(int edad) {
-        this.edad = edad;
+    public double getCapacidadMetrosCubicos() {
+        return capacidadMetrosCubicos;
     }
 
-    public int getDocumento() {
-        return documento;
+    public double getRendimientoKilometrosPorGalon() {
+        return rendimientoKilometrosPorGalon;
     }
 
-    public void setDocumento(int documento) {
-        this.documento = documento;
+    public String getCodigoSedeBase() {
+        return codigoSedeBase;
+    }
+
+    public String getEstado() {
+        return estado;
+    }
+
+    public void setEstado(String estado) {
+        this.estado = estado;
+    }
+
+    public double getKilometrosRecorridos() {
+        return kilometrosRecorridos;
+    }
+
+    public void setKilometrosRecorridos(double kilometrosRecorridos) {
+        this.kilometrosRecorridos = kilometrosRecorridos;
+    }
+
+    public String getCedulaConductor() {
+        return cedulaConductor;
+    }
+
+    public String getNombreConductor() {
+        return nombreConductor;
+    }
+
+    public String getCelularConductor() {
+        return celularConductor;
+    }
+
+    public String getCorreoConductor() {
+        return correoConductor;
+    }
+
+    public String getCategoriaLicencia() {
+        return categoriaLicencia;
     }
 
     public Stack getPilaDePaquetes() {
@@ -50,9 +112,15 @@ public class Vehiculo {
     @Override
     public String toString() {
         return "Vehiculo{" +
-                "nombre='" + nombre + '\'' +
-                ", edad=" + edad +
-                ", documento=" + documento +
+                "placa='" + placa + '\'' +
+                ", tipoVehiculo='" + tipoVehiculo + '\'' +
+                ", capacidadKilogramos=" + capacidadKilogramos +
+                ", capacidadMetrosCubicos=" + capacidadMetrosCubicos +
+                ", rendimientoKilometrosPorGalon=" + rendimientoKilometrosPorGalon +
+                ", sedeBase='" + codigoSedeBase + '\'' +
+                ", estado='" + estado + '\'' +
+                ", kilometrosRecorridos=" + kilometrosRecorridos +
+                ", conductor='" + nombreConductor + '\'' +
                 ", pilaDePaquetes=" + pilaDePaquetes +
                 '}';
     }

@@ -1,0 +1,11 @@
+# placa;tipo;capacidad_kg;capacidad_m3;rendimiento_km_galon;sede_base;estado;km_recorridos;cedula_conductor;nombre_conductor;celular_conductor;correo_conductor;licencia
+ABC123;Moto;180;0.8;115;MED01;Disponible;0;1000000001;Ana Torres;3000000001;conductor01@example.com;A2
+DEF456;Moto;200;0.9;110;ENV01;Disponible;0;1000000002;Luis Rojas;3000000002;conductor02@example.com;A2
+GHI789;Furgón;1800;12;42;RIO01;Disponible;0;1000000003;Marta Gómez;3000000003;conductor03@example.com;B2
+JKL012;Furgón;2200;15;38;SFA01;Disponible;0;1000000004;Carlos Mejía;3000000004;conductor04@example.com;B2
+MNO345;Camión;6500;32;24;CAU01;Disponible;0;1000000005;Diana López;3000000005;conductor05@example.com;C2
+PQR678;Camión;8000;40;21;APA01;Disponible;0;1000000006;Jorge Castro;3000000006;conductor06@example.com;C3
+STU901;Furgón;2500;18;35;TUR01;Disponible;0;1000000007;Paula Gil;3000000007;conductor07@example.com;B2
+VWX234;Moto;160;0.7;120;LAC01;Disponible;0;1000000008;Andrés Ruiz;3000000008;conductor08@example.com;A2
+YZA567;Camión;5000;28;27;MAR01;Disponible;0;1000000009;Sofía Díaz;3000000009;conductor09@example.com;C2
+BCD890;Furgón;2000;14;40;PBE01;Disponible;0;1000000010;Mateo Vera;3000000010;conductor10@example.com;B2

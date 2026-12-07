@@ -1,0 +1,268 @@
+@startuml
+title Diagrama de clases - RutaExpress
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype ortho
+skinparam packageStyle rectangle
+skinparam dpi 180
+
+package "Modelos del dominio" {
+  class Cliente {
+    - documento: String
+    - tipoDeCliente: String
+    - nombre: String
+    - telefono: String
+    - correo: String
+    - direccion: String
+    - municipio: String
+    - fechaDeRegistro: String
+    - guiaDePedidos: List
+    + buscarCliente...
+  }
+
+  class Paquete {
+    - numeroDeGuia: String
+    - documentoRemitente: String
+    - nombreDestinatario: String
+    - sedes origen/destino: String
+    - peso, dimensiones: double
+    - valorDeclarado: double
+    - tipoDeServicio: String
+    - fragil: boolean
+    - estado: String
+    - costoEnvio: double
+    - historialDeRastreo: List
+    + getPesoFacturable(): double
+    + estaVencido(fecha): boolean
+  }
+
+  class Vehiculo {
+    - placa: String
+    - tipoVehiculo: String
+    - capacidades: double
+    - sedeBase: String
+    - estado: String
+    - kilometrosRecorridos: double
+    - datos del conductor
+    - pilaDePaquetes: Stack
+  }
+
+  class Sede {
+    - codigo: String
+    - nombre: String
+    - municipio: String
+    - direccion: String
+    - tipoDeSede: String
+    - capacidadBodegaKg: double
+    - telefono: String
+    - correoCoordinador: String
+    - paquetesParaDespachar: Queue
+  }
+
+  class Via {
+    - codigoOrigen: String
+    - codigoDestino: String
+    - distanciaEnKilometros: double
+    - tiempo: int
+    - peajes: double
+    - tipoVia: String
+    - estado: String
+  }
+
+  class PQR {
+    - numeroDePeticion: int
+    - documentoCliente: String
+    - numeroDeGuia: String
+    - tipo: String
+    - descripcion: String
+    - fechaRadicacion: String
+    - estado: String
+    - seguimiento: List
+  }
+
+  class SeguimientoPQR {
+    - fechaHora: String
+    - funcionario: String
+    - anotacion: String
+  }
+
+  class EventoRastreo {
+    - fechaHora: String
+    - codigoSede: String
+    - descripcion: String
+    - responsable: String
+  }
+
+  class Ruta {
+    - secuenciaSedes: String
+    - distanciaEnKilometros: double
+    - tiempoEnMinutos: int
+    - valorPeajes: double
+  }
+}
+
+package "Estructuras de datos propias" {
+  class Node {
+    - data: Object
+    - link: Node
+  }
+
+  class List {
+    - head: Node
+    + AddFirst(Object)
+    + AddLast(Object)
+    + Size(): int
+  }
+
+  class Queue {
+    - first: Node
+    - last: Node
+    + Enqueue(Object)
+    + Dequeue(): Object
+  }
+
+  class Stack {
+    - top: Node
+    + Push(Object)
+    + Pop(): Object
+  }
+
+  class DoubleNode {
+    - data: Object
+    - previous: DoubleNode
+    - next: DoubleNode
+  }
+
+  class DoubleList {
+    - head: DoubleNode
+    - tail: DoubleNode
+    + AddFirst(Object)
+    + AddLast(Object)
+    + AddPos(Object, int)
+  }
+
+  class BinaryNode {
+    - data: Object
+    - left: BinaryNode
+    - right: BinaryNode
+  }
+
+  class BinaryTree {
+    - raiz: BinaryNode
+    + agregarPaquete(Paquete): boolean
+    + buscarPaquete(String): Paquete
+    + paquetesEnOrden(): List
+  }
+
+  class NodoTernario {
+    - caracter: char
+    - izquierda: NodoTernario
+    - centro: NodoTernario
+    - derecha: NodoTernario
+    - cliente: Cliente
+  }
+
+  class ArbolTernario {
+    - raiz: NodoTernario
+    + agregarCliente(Cliente)
+    + buscarPorPrefijo(String): List
+  }
+}
+
+package "Red y persistencia" {
+  class Vertex {
+    - data: Object
+    - adjacency: List
+  }
+
+  class Graph {
+    - vertexs: List
+    - vias: List
+    + agregarSede(Sede): boolean
+    + agregarVia(Via): boolean
+    + rutaMasCorta(String, String): Ruta
+  }
+
+  class ArchivoClientes
+  class ArchivoPaquetes
+  class ArchivoRed
+  class CorreoSMTP
+}
+
+' Contencion de estructuras dentro de los modelos
+Cliente *--> "1" List : guias
+Paquete *--> "1" List : historial
+Sede *--> "1" Queue : bodega
+Vehiculo *--> "1" Stack : carga
+PQR *--> "1" List : seguimientos
+
+' Relaciones de los nodos
+List *--> "*" Node : contiene
+Node --> "0..1" Node : siguiente
+Queue *--> "*" Node : almacena
+Stack *--> "*" Node : almacena
+DoubleList *--> "*" DoubleNode : contiene
+DoubleNode --> "0..1" DoubleNode : anterior/siguiente
+
+' Contenido almacenado en los nodos
+Node --> "0..1" Cliente : data cliente
+Node --> "0..1" Paquete : data paquete
+Node --> "0..1" EventoRastreo : data evento
+Node --> "0..1" SeguimientoPQR : data seguimiento
+DoubleNode --> "0..1" Vehiculo : data vehiculo
+
+' Arboles
+BinaryTree *--> "0..1" BinaryNode : raiz
+BinaryNode --> "0..1" Paquete : clave guia
+BinaryNode --> "0..2" BinaryNode : hijos
+ArbolTernario *--> "0..1" NodoTernario : raiz
+NodoTernario --> "0..1" Cliente : nombre
+NodoTernario --> "0..3" NodoTernario : ramas
+
+' Grafo
+Graph *--> "1" List : lista vertices
+Graph *--> "1" List : lista vias
+Vertex *--> "1" List : vecinos
+Vertex --> "1" Sede : data
+Graph --> "*" Vertex : contiene
+Graph --> "*" Via : conecta sedes
+Graph ..> Ruta : calcula
+
+' Archivos
+ArchivoClientes ..> Cliente : lee/escribe
+ArchivoPaquetes ..> Paquete : lee/escribe
+ArchivoPaquetes ..> BinaryTree : carga/guarda
+ArchivoRed ..> Graph : lee/redimensiona
+ArchivoRed ..> Sede : crea
+ArchivoRed ..> Via : crea
+
+' Correo
+CorreoSMTP ..> Cliente : bienvenida
+CorreoSMTP ..> Vehiculo : hoja de ruta
+CorreoSMTP ..> Paquete : seguimiento
+CorreoSMTP ..> PQR : radicacion/cierre
+
+note right of List
+  Las estructuras son propias.
+  No se usan colecciones java.util
+  para almacenar los datos.
+end note
+
+note right of Stack
+  El ultimo paquete cargado
+  es el primero que se baja.
+end note
+
+note right of Queue
+  Se conserva el orden FIFO
+  en la bodega y las PQR.
+end note
+
+legend right
+  ||= símbolo ||= significado ||
+  | *-- | composición: el objeto contiene la estructura |
+  | --> | relación dirigida |
+  | ..> | uso o dependencia |
+endlegend
+@enduml

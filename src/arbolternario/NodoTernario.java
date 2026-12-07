@@ -22,10 +22,6 @@ public class NodoTernario {
         return data;
     }
 
-    public void setData(Object data) {
-        this.data = data;
-    }
-
     public NodoTernario getDerecha() {
         return derecha;
     }

@@ -21,10 +21,6 @@ public class BinaryNode {
         return data;
     }
 
-    public void setData(Object data) {
-        this.data = data;
-    }
-
     public BinaryNode getRight() {
         return right;
     }

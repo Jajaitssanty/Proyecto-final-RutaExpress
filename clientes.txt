@@ -1,0 +1,20 @@
+1000000001;Estándar;Ana Maria Gomez;3000000001;cliente01@example.com;Calle 10 # 20-30;Medellin;2026-11-22;123456789|215561090
+1000000002;Premium;Carlos Andres Perez;3000000002;cliente02@example.com;Carrera 15 # 8-42;Envigado;2026-11-22;234567890
+1000000003;Estándar;Lina Marcela Torres;3000000003;cliente03@example.com;Calle 32 # 14-18;Rionegro;2026-11-22;345678901
+1000000004;Premium;Juan David Restrepo;3000000004;cliente04@example.com;Carrera 7 # 21-16;La Ceja;2026-11-22;
+1000000005;Estándar;Sofia Ramirez Lopez;3000000005;cliente05@example.com;Calle 18 # 9-25;Marinilla;2026-11-22;
+1000000006;Premium;Mateo Alvarez Ruiz;3000000006;cliente06@example.com;Carrera 12 # 30-11;Guarne;2026-11-22;
+1000000007;Estándar;Valentina Castro Mora;3000000007;cliente07@example.com;Calle 6 # 4-50;Santa Fe de Antioquia;2026-11-22;
+1000000008;Premium;Santiago Ospina Gil;3000000008;cliente08@example.com;Carrera 20 # 16-33;Caucasia;2026-11-22;
+1000000009;Estándar;Isabella Cardona Rios;3000000009;cliente09@example.com;Calle 11 # 7-19;Apartado;2026-11-22;
+1000000010;Premium;Nicolas Marin Vera;3000000010;cliente10@example.com;Carrera 5 # 10-28;Turbo;2026-11-22;
+1000000011;Estándar;Laura Jimenez Cano;3000000011;cliente11@example.com;Calle 24 # 13-07;Medellin;2026-11-22;
+1000000012;Premium;Samuel Hernandez Hoyos;3000000012;cliente12@example.com;Carrera 9 # 22-40;Envigado;2026-11-22;
+1000000013;Estándar;Mariana Duque Pardo;3000000013;cliente13@example.com;Calle 16 # 5-31;Rionegro;2026-11-22;
+1000000014;Premium;Daniel Sanchez Mesa;3000000014;cliente14@example.com;Carrera 18 # 11-26;La Ceja;2026-11-22;
+1000000015;Estándar;Camila Giraldo Leon;3000000015;cliente15@example.com;Calle 3 # 19-44;Marinilla;2026-11-22;
+1000000016;Premium;Andres Felipe Montoya;3000000016;cliente16@example.com;Carrera 14 # 6-37;Guarne;2026-11-22;
+1000000017;Estándar;Manuela Zapata Arias;3000000017;cliente17@example.com;Calle 28 # 2-15;Santa Fe de Antioquia;2026-11-22;
+1000000018;Premium;Tomas Palacio Velez;3000000018;cliente18@example.com;Carrera 8 # 17-22;Caucasia;2026-11-22;
+1000000019;Estándar;Daniela Quintero Mejia;3000000019;cliente19@example.com;Calle 13 # 25-09;Apartado;2026-11-22;
+1000000020;Premium;Miguel Angel Cardenas;3000000020;cliente20@example.com;Carrera 11 # 3-41;Turbo;2026-11-22;

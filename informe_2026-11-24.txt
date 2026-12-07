@@ -1,0 +1,35 @@
+INFORME DE OPERACIÓN - RutaExpress
+Fecha: 2026-11-24
+
+Ingresos por sede:
+MED01 - RutaExpress Medellin: $14250
+ENV01 - RutaExpress Envigado: $33902
+RIO01 - RutaExpress Rionegro: $18400
+SFA01 - RutaExpress Santa Fe: $0
+CAU01 - RutaExpress Caucasia: $0
+APA01 - RutaExpress Apartado: $0
+TUR01 - RutaExpress Turbo: $0
+LAC01 - RutaExpress La Ceja: $0
+MAR01 - RutaExpress Marinilla: $0
+PBE01 - RutaExpress Puerto Berrio: $0
+YAR01 - RutaExpress Yarumal: $0
+GUA01 - RutaExpress Guarne: $0
+
+Ingresos por tipo de servicio:
+Estándar: $14250
+Express: $33902
+Contra entrega: $18400
+
+Paquete más pesado: 234567890 - 3.00 kg
+Peso promedio por paquete: 2.17 kg
+Cliente con más envíos: Ana Maria Gomez (1000000001) - 1 envíos
+Vehículo con más kilómetros: No hay vehículos.
+Paquetes vencidos: 2
+
+PQR abiertas: 0
+PQR en trámite: 0
+PQR cerradas: 0
+PQR por tipo - Petición: 0
+PQR por tipo - Queja: 0
+PQR por tipo - Reclamo: 0
+PQR por tipo - Sugerencia: 0

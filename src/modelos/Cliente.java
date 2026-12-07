@@ -3,17 +3,17 @@ package modelos;
 import estructuras.List;
 
 public class Cliente {
-    private int documento;
+    private String documento;
     private String tipoDeCliente;
     private String nombre;
-    private int telefono;
-    private int correo;
+    private String telefono;
+    private String correo;
     private String direccion;
     private String municipio;
     private String fechaDeRegistro;
     private List guiaDePedidos;
 
-    public Cliente(int documento, String tipoDeCliente, String nombre, int telefono, int correo,
+    public Cliente(String documento, String tipoDeCliente, String nombre, String telefono, String correo,
                    String direccion, String municipio, String fechaDeRegistro) {
         this.documento = documento;
         this.tipoDeCliente = tipoDeCliente;
@@ -26,11 +26,11 @@ public class Cliente {
         guiaDePedidos = new List();
     }
 
-    public int getDocumento() {
+    public String getDocumento() {
         return documento;
     }
 
-    public void setDocumento(int documento) {
+    public void setDocumento(String documento) {
         this.documento = documento;
     }
 
@@ -58,19 +58,19 @@ public class Cliente {
         this.nombre = nombre;
     }
 
-    public int getTelefono() {
+    public String getTelefono() {
         return telefono;
     }
 
-    public void setTelefono(int telefono) {
+    public void setTelefono(String telefono) {
         this.telefono = telefono;
     }
 
-    public int getCorreo() {
+    public String getCorreo() {
         return correo;
     }
 
-    public void setCorreo(int correo) {
+    public void setCorreo(String correo) {
         this.correo = correo;
     }
 
@@ -98,17 +98,22 @@ public class Cliente {
         this.guiaDePedidos = guiaDePedidos;
     }
 
+    public void agregarGuia(String numeroDeGuia) {
+        guiaDePedidos.AddLast(numeroDeGuia);
+    }
+
     @Override
     public String toString() {
         return "Cliente{" +
-                "documento=" + documento +
-                ", tipoDeCliente='" + tipoDeCliente + '\'' +
-                ", nombre='" + nombre + '\'' +
-                ", telefono=" + telefono +
-                ", correo=" + correo +
-                ", direccion='" + direccion + '\'' +
-                ", fechaDeRegistro='" + fechaDeRegistro + '\'' +
+                "documento=" + documento + "\n" +
+                ", tipoDeCliente='" + tipoDeCliente + '\n' +
+                ", nombre='" + nombre + '\n' +
+                ", telefono=" + telefono + "\n" +
+                ", correo=" + correo + "\n" +
+                ", direccion='" + direccion + '\n' +
+                ", municipio='" + municipio + '\n' +
+                ", fechaDeRegistro='" + fechaDeRegistro + '\n' +
                 ", guiaDePedidos=" + guiaDePedidos +
-                '}';
+                '}' + "\n";
     }
 }

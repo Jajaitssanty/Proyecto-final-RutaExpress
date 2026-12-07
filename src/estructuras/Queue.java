@@ -39,4 +39,8 @@ public class Queue {
         }
         return data;
     }
+
+    public Node getFirst() {
+        return first;
+    }
 }
